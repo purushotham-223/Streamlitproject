@@ -1,0 +1,46 @@
+<html>
+<head>
+	<title>Student Details</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>Student Details</h1>
+		<nav>
+			<ul>
+				<li><a href="#add-student">Add Student</a></li>
+				<li><a href="#view-students">View Students</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+		<section id="add-student">
+			<h2>Add Student</h2>
+			<form id="add-student-form">
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="name"><br><br>
+				<label for="age">Age:</label>
+				<input type="number" id="age" name="age"><br><br>
+				<label for="grade">Grade:</label>
+				<input type="text" id="grade" name="grade"><br><br>
+				<button type="submit">Add Student</button>
+			</form>
+		</section>
+		<section id="view-students">
+			<h2>View Students</h2>
+			<table id="students-table">
+				<thead>
+					<tr>
+						<th>Name</th>
+						<th>Age</th>
+						<th>Grade</th>
+					</tr>
+				</thead>
+				<tbody id="students-tbody">
+				</tbody>
+			</table>
+		</section>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
